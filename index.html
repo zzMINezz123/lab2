@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Дискретна математика — Відображення</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <nav class="sectors">
+    <button class="sector-btn active" data-target="task1">Завдання 1</button>
+    <button class="sector-btn" data-target="task2">Завдання 2</button>
+  </nav>
+ 
+</header>
+
+<main>
+  <!-- таск 1 -->
+  <section id="task1" class="task">
+    <h2>Завдання 1</h2>
+    <p>f(x) = x² - 3x + 2 для X, Y ⊂ N</p>
+    <p>Програма визначає, чи є відповідність між двома множинами коректним відображенням.</p>
+    <label>Множина X: <input id="setX1" placeholder="Напр. 1,2,3"></label>
+    <!-- <label>Множина Y: <input id="setY1" placeholder="Напр. a,b,c"></label> -->
+    <button onclick="checkMapping()">Перевірити</button>
+    <p id="result1"></p>
+  </section>
+
+  <!-- таск 2 -->
+  <section id="task2" class="task hidden">
+    <h2>Завдання 2</h2>
+    <p>f(x) = x² - 3x + 2 для X, Y ⊂ N</p>
+    <p>Перевірка властивостей відображення: ін’єктивність, сюр’єктивність, бієктивність.</p>
+    <label>Множина X: <input id="setX2" placeholder="Напр. 1,2,3"></label>
+    <!-- <label>Множина Y: <input id="setY2" placeholder="Напр. a,b,c"></label> -->
+    <button onclick="checkProperties()">Перевірити властивості</button>
+    <p id="result2"></p>
+  </section>
+
+
+ 
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
